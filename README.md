@@ -10,16 +10,10 @@
 
 ---
 
-### Tech Stack
+### 技术栈
 
-- **AI & Agent / RAG**: Native OpenAI SDK Agent Harness (Wave Concurrency, KV-Cache Prefix Engineering, AST Repo Map, HITL, Docker Sandbox), Native JSON-RPC 2.0 MCP Client, LangChain4j, Spring AI, Hybrid RAG (`BM25 + RRF`), OpenTelemetry GenAI, Automated Eval
-- **Backend**: Python 3.11+ (`Asyncio`, FastAPI, SSE, Pydantic v2, Pytest), Java 17/21, Spring Boot 3, Spring Security 6, Spring AOP, MyBatis-Plus, JJWT, JUnit
-- **Data & Cache**: MySQL 8, SQLite, Redis 7 (Multi-level Cache, Lua Rate Limiting, Atomic Writeback, Fault Degradation)
-- **Frontend**: TypeScript, Next.js 15 (SSR), React 19, TanStack Query, Tailwind CSS, Vue 3, Pinia, Element Plus, ECharts, PDF.js, SVG
-- **DevOps & Tools**: Docker / Docker Compose, GitHub Actions CI/CD, Nginx, Linux, Maven, `uv`, pnpm Monorepo, Git / Git Worktree
-
----
-
-### Honors
-
-- **Challenge Cup (挑战杯) Provincial 3rd Prize (Hubei)** — Offshore Wind Power Intelligent Monitoring & Data Analysis System (Python data cleaning, statistical analysis & documentation)
+- **AI Agent 与 RAG**：原生 OpenAI SDK 智能体底座（波次并发调度、KV-Cache 前缀工程、AST 代码地图、HITL 人工审批、Docker 沙箱隔离）、原生 JSON-RPC 2.0 MCP 客户端、LangChain4j、Spring AI、混合检索 RAG（`BM25 + RRF`）、OpenTelemetry GenAI 可观测追踪与自动化评测
+- **后端开发**：Python 3.11+（`Asyncio`、FastAPI、SSE、Pydantic v2、Pytest）、Java 17/21、Spring Boot 3、Spring Security 6、Spring AOP、MyBatis-Plus、JJWT、JUnit
+- **数据与缓存**：MySQL 8、SQLite、Redis 7（多级缓存、Lua 原子限流、增量原子回写、故障退避降级）
+- **前端与桌面端**：TypeScript、Next.js 15（SSR）、React 19、TanStack Query、Tailwind CSS、Vue 3、Pinia、Element Plus、ECharts、PDF.js、SVG、Tauri 2（Rust 跨平台桌面封装）
+- **工程化与运维**：Docker / Docker Compose、GitHub Actions CI/CD（跨平台自动构建与发布）、PyInstaller、Nginx、Linux、Maven、`uv`、pnpm Monorepo、Git / Git Worktree
